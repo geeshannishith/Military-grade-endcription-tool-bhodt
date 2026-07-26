@@ -1,26 +1,24 @@
-# 🚀 Key Features
-AES-256 Encryption: Utilizes the highest standard of encryption to ensure data integrity and confidentiality.
+# BHODT Hardware-Bound Cipher v7.0 🛡️
 
-Military-Grade Security: Provides top-tier privacy, protecting files against unauthorized access.
+A military-grade, hardware-locked file and folder encryption tool built with Python and Tkinter. This tool ensures that encrypted files and folders can **only** be decrypted on the exact creator device using hardware fingerprints (HWID). If the encrypted data or key is moved to an unauthorized device, the decryption process will automatically fail and block access.
 
-User-Friendly GUI: Features an intuitive interface designed for seamless, efficient operation.
+---
 
-Fast & Efficient: Optimized for rapid encryption and decryption, handling files with ease.
+## ✨ Key Features
 
-Cross-Platform: Built for reliable performance across Windows, macOS, and Linux.
+* **Folder & File Batch Processing:** Encrypt or decrypt entire directories or single files seamlessly with a single click.
+* **Strict Hardware-Binding (HWID):** Files and decryption keys are securely bound to the host device's hardware signature (Motherboard UUID, CPU, MAC, etc.).
+* **Auto Key Generation:** Automatically generates a secure hardware-locked key file (`bhodt_hardware_key.txt`) inside the destination folder during encryption.
+* **Modern Cyber-Themed GUI:** Built with a custom Glassmorphism/Dark Matrix UI layout using Tkinter.
+* **Cross-Format Support:** Supports standard file encryption as well as locking Python scripts into self-contained security wrappers.
 
-# ⚙️ How It Works
-Encrypt: Select a file and set a robust, unique password. Our algorithm converts it into a secure, protected format.
+---
 
-Decrypt: Choose an encrypted file, input the correct password, and instantly recover your original data.
+## 🛠️ Requirements & Installation
 
-# 🛠️ Technical Specifications
-Core Logic: Advanced Encryption Standard (AES) 256-bit.
+Make sure you have **Python 3.x** installed on your system. 
 
-Purpose: Protecting private documents and sensitive information from potential breaches.
-
-# BHODT AES-256 File Encryptor
-A high-performance, military-grade encryption tool developed by BHODT (Black Hat Developing Team), designed to secure sensitive data using the industry-standard AES-256 algorithm.
-
-# Military-grade-endcription-tool-bhodt
-We are the Black Hat Developing Team (BHODT), a collective dedicated to cybersecurity and robust software engineering. Our mission is to build secure, resilient, and practical tools for the modern digital era. We prioritize privacy, security, and clean code in every project we develop.  Developed with 🛡️ by BHODT
+1. Clone or download this repository.
+2. Install the required dependencies (if any standard libraries are used, Python standard libraries are primarily utilized, but ensure Pillow is installed for logo rendering if needed):
+   ```bash
+   pip install pillow
